@@ -55,6 +55,14 @@ Splitting one document into two spends one of the two loads, so split only when 
 - **By sequence**: split a run of steps where the post-completion steps tempt the agent to rush the one in front of it. Keeping them out of view drives more legwork on the current task. Beware the reverse: merging sequences exposes each step's later steps to what follows, inviting premature completion.
 - **By invocation**, skill-specific: see [`SKILL-MECHANICS.md`](SKILL-MECHANICS.md).
 
+## Repo instruction files
+
+An `AGENTS.md` is a set of context pointers, not a tour. Classify the target first: an ordinary repository root, a nested subtree, or personal and global policy. Hold an ordinary root to roughly 20 lines and a nested file to 1 to 10; more than 40 is suspicious and more than 100 is misplaced documentation unless the file carries durable intent available nowhere else.
+
+Put each rule in its nearest durable home: code, configuration or an executable check first, README for human explanation, `AGENTS.md` only for non-obvious intent, constraints, hazards, ownership boundaries and pointers. Create a nested file only for a genuine local delta such as subtree ownership, generated or frozen areas, placement traps or a recurring mistake an agent cannot cheaply infer. Never for task history, implementation summaries or directory tours.
+
+Verify every path, command and claimed convention locally. A guess or a one-off observation does not become a standing rule.
+
 ## Leading words
 
 A **leading word** is a compact concept already living in the model's pretraining that the agent thinks with while running the document (_lesson_, _fog of war_, _tracer bullets_). Repeated as a token, never as a sentence, it accumulates a distributed definition and anchors a whole region of behaviour in the fewest tokens, by recruiting priors the model already holds. Coining your own works if you define it clearly, but a made-up word recruits no priors: you pay in definition tokens what a pretrained word gives free; reach for an existing word first.

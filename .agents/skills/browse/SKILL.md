@@ -1,6 +1,6 @@
 ---
 name: browse
-description: The user's real Brave or Chrome with their logins and tabs, through the browse CLI. Use only when a task needs that browser: signed-in sites, SSO, cookies. Otherwise agent-browser.
+description: The user's real Brave or Chrome with their logins and tabs, via the browse CLI. Use only when the task needs it: signed-in sites, SSO, cookies. Otherwise agent-browser.
 ---
 
 # browse

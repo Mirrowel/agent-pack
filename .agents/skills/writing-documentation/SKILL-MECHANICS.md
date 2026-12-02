@@ -11,9 +11,21 @@ Two choices, trading the two loads:
 
 Pick model-invocation only when the agent must reach the skill on its own, or another skill must. If it only ever fires by hand, make it user-invoked and pay no context load.
 
+Shared reference that two user-invoked skills both need can live in neither: with no descriptions, neither can fire the other. Push it to a plain file outside the skill system: external reference any skill can point at.
+
 NOTE: opencode 1.x ignores `disable-model-invocation`. There every skill with a description is model-invoked, the user-invoked option is unavailable, and each description is permanent context load.
 
-Shared reference that two user-invoked skills both need can live in neither: with no descriptions, neither can fire the other. Push it to a plain file outside the skill system: external reference any skill can point at.
+## Descriptions
+
+The description is the shortest reliable call trigger, quoted, 175 characters or fewer. It is permanent context load: every word earns its place or goes.
+
+## Revising a skill
+
+Before changing structure or removing material, read the skill's `SKILL.md` and every file it directly loads. After the change, verify that every referenced path exists and exercise any bundled script. Replace stale guidance instead of appending history.
+
+## Testing a change
+
+A change to a skill or its description needs evidence that it altered behaviour. Change one line, run old and new on the same task, and report the delta: [`CALIBRATION.md`](CALIBRATION.md).
 
 ## Splitting by invocation
 

@@ -1,6 +1,6 @@
 ---
 name: agent-browser
-description: Headless Chrome over CDP through the shell: open, click, fill, screenshot, console, network, a11y, vitals, logins, Electron. Default browser tool and the only one on CI. The user's own browser is browse.
+description: Headless Chrome through the shell: open, click, fill, screenshot, console, network, a11y, vitals, logins, Electron. Default browser tool and the only one on CI.
 ---
 
 # agent-browser

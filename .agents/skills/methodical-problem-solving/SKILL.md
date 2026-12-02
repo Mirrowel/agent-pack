@@ -65,7 +65,7 @@ Scale exception: when the cause is visible on sight (a typo, a missing null chec
 
 ## Phase 7: Reflect
 
-- One to three sentences each: what was the root cause, why did it survive until now, and is the same defect pattern lurking elsewhere in the codebase? If yes, grep for siblings and report them. Fix them only when asked.
+- One to three sentences each: what you established, not the journey. The root cause and the evidence for it, why it survived until now, and whether the same pattern lurks elsewhere. If it does, grep for siblings and report them; fix them only when asked.
 - If a wrong assumption cost you time, note what evidence would have killed it earlier: that is the check to run first next time.
 
 ## Anti-patterns (hard stops)

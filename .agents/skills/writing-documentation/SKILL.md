@@ -15,9 +15,9 @@ One of: User, Developer, Agent. Hold it in mind. Do not label the document with 
 
 Think about what information is relevant, and how it needs to be cited.
 
-- **User**: a "how do I do this" guide. Only the app surface, no references to the code.
+- **User**: a "how do I do this" guide. Only the app surface, no references to the code. A README lets the reader understand the offer, decide whether it fits, reach a result, operate and recover; the common path and defaults come before advanced configuration, migration and troubleshooting.
 - **Developer or Agent**: an introduction to the project, its edge cases and environment specifics, style and implementation guides.
-- **Agent instructions**: short sentences in technical English (ASD-STE100), one requirement per sentence, RFC 2119 words (MUST, SHOULD, MAY) with their defined strength. When migrating or compressing such instructions, do not escalate importance: a SHOULD never becomes a MUST. For the structure of such text (skills, `AGENTS.md`, instruction packs): read `FOR-AGENTS.md`; when the document is a skill, also `SKILL-MECHANICS.md`. To shorten such text for the model without losing a rule: `COMPRESSION.md`.
+- **Agent instructions**: short sentences in technical English (ASD-STE100), one requirement per sentence, RFC 2119 words (MUST, SHOULD, MAY) with their defined strength. When migrating or compressing such instructions, do not escalate importance: a SHOULD never becomes a MUST. For the structure of such text (skills, `AGENTS.md`, instruction packs): read `FOR-AGENTS.md`; when the document is a skill, also `SKILL-MECHANICS.md`. To shorten such text for the model without losing a rule: `COMPRESSION.md`. To check that a changed instruction actually altered behaviour: `CALIBRATION.md`.
 
 ## Phase 3: Is this documentation needed?
 
@@ -35,6 +35,8 @@ Think about what information is relevant, and how it needs to be cited.
 - Do not state behavior the reader already expects ("closing the terminal or rebooting loses nothing", when the app has a session system).
 - Do not blanket-avoid technical terms for a technical audience: "the app keeps every conversation in its database", not "in a store on the host".
 - No grandiose qualifiers: "the exact <thing>", "the honest <thing>", "quietly".
+- Verify every example, output, default and behavioural claim against the current product.
+- Put a condition or warning before the action it governs; put proof after the action that needs it.
 
 ## Rules for user-facing pages
 
