@@ -32,7 +32,7 @@ warm_browser
 
 # --- CLI -------------------------------------------------------------------
 npm_log="$(mktemp)"
-if ! npm install -g agent-browser --ignore-scripts=false --loglevel=warn >"$npm_log" 2>&1; then
+if ! npm install -g agent-browser --prefer-offline --ignore-scripts=false --loglevel=warn >"$npm_log" 2>&1; then
   warn "npm install failed"
   sed -n '1,40p' "$npm_log"
   summary "npm install failed"
