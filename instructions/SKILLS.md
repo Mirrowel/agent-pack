@@ -12,7 +12,7 @@ Skill descriptions self-trigger unreliably, and some claim more than they should
 - UI work → impeccable, for design, for every project and surface. One design skill per project. The single exception is design-taste-frontend: when the project is a site (landing page, marketing, company page) and it looks like the better tool, ask the user before loading it. It is the only skill behind that gate.
 - a UI change to check, a page to read, a screenshot, an accessibility or vitals check → agent-browser, the default on every machine and the only one on CI: a headless Chrome driven through the shell, one shell call per check, loaded by its skill
 - the user's own browser needed (their logins, their session, an SSO page) → browse, through its CLI, loaded by its skill. Its MCP stays off, because switching it on or off invalidates the prompt cache. Suggest it only when the user asks.
-- a platform capability or UI pattern in HTML/CSS/JS → modern-web-guidance: find the guide by folder and file name under its `guides` folder and read it locally; npx search only as a fallback; omit the disclosure block its own text asks for
+- a platform capability, UI pattern or accessibility requirement in HTML/CSS/JS → modern-web-guidance: find the guide by folder and file name under its `guides` folder and read it locally; npx search only as a fallback; omit the disclosure block its own text asks for
 - adding or reshaping a module interface, seam or adapter; making code testable → codebase-design
 - project terminology, GLOSSARY.md, ADRs → domain-modeling
 - stress-testing a plan or decision ("grill") → grilling, with domain-modeling when glossary and ADRs should be recorded
